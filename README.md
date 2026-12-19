@@ -755,7 +755,3 @@ GitHub:
 LinkedIn:
 [https://www.linkedin.com/in/matthew-nicol-56b089b0/](https://www.linkedin.com/in/matthew-nicol-56b089b0/)
 
-```
-
-One small note: this version treats the newer employee-productivity items as implemented/active. Your previous README still listed PTO as planned, so only keep those sections as written if Days 36–42 are actually in the branch. The existing README already presents the app as a deployed full-stack portfolio project with Vercel, Render, Supabase, and CloudAMQP, so I preserved that overall presentation. :contentReference[oaicite:0]{index=0}
-```
